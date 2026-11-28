@@ -3,7 +3,7 @@ import { defineConfig } from 'tsdown';
 export default defineConfig({
   entry: 'src/index.tsx',
   format: ['esm'],
-  banner: { js: '#!/usr/bin/env node' },
+  fixedExtension: false,
   external: ['ink', 'react'],
   jsx: 'automatic',
   outDir: 'dist',
