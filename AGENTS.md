@@ -262,6 +262,7 @@ const fileInfo = await scanner.processFile(filePath);
 #### Testing Configuration
 
 **vitest.config.ts**:
+
 ```typescript
 export default defineConfig({
   test: {
@@ -278,6 +279,7 @@ export default defineConfig({
 ```
 
 This configuration enables:
+
 - InSource testing pattern with tests alongside source code
 - Global test functions without imports (describe, test, expect)
 - Proper React JSX transformation for terminal UI components

@@ -124,6 +124,7 @@ bun run ci  # Runs all checks: build, lint, typecheck, knip, test
 ```
 
 Individual checks:
+
 ```bash
 bun run typecheck      # TypeScript: 0 errors required
 bun run check:write    # Biome: Auto-fix + 0 errors required
@@ -180,12 +181,12 @@ if (import.meta.vitest != null) {
 ```
 
 Run tests:
+
 ```bash
 bun run test          # Run all tests
 bun run test:watch    # Test in watch mode
 bun run test src/file.ts  # Test specific file
 ```
-
 
 ## User Interface
 
